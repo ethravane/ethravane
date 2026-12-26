@@ -1,1 +1,1 @@
-
+ethravane-logo.png: Replace with final transparent logo if needed.\nfounder-avatar.jpg: Founder illustration supplied by the founder.\n
