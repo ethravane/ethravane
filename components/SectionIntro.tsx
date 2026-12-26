@@ -1,0 +1,1 @@
+export default function SectionIntro({label,title,body}:{label:string,title:string,body:string}){return <div className="max-w-3xl"><div className="eyebrow mb-5">{label}</div><h1 className="display text-5xl md:text-7xl">{title}</h1><p className="mt-7 max-w-2xl text-base leading-7 text-[#69655f]">{body}</p></div>}
