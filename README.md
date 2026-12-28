@@ -24,7 +24,7 @@ A responsive Next.js website starter for ETHRAVANE, an independent early-stage A
 ## Before publishing
 - Replace `public/ethravane-logo.png` with the approved transparent logo file.
 - Verify the founder portrait file and crop.
-- Replace the placeholder email `contact@ethravane.org` with the official company email.
+- Replace the placeholder email `triqoilai@gmail.com` with the official company email.
 - Add the real company domain and legal/privacy details as appropriate.
 - Review all content and links.
 
